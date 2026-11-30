@@ -1,3 +1,7 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Drawing;
 using UnityEngine;
 
 public class PhysicLayerSwitch : MonoBehaviour
@@ -10,12 +14,24 @@ public class PhysicLayerSwitch : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // TODO (workshop) : passer l'objet dans m_holeLayer pour qu'il traverse le sol.
-        // Si l'objet possède un SizeRange, ne le faire que si sa taille <= m_sizeThreshold.
+        var sizeRange = other.GetComponent<SizeRange>();
+
+        if (sizeRange != null)
+        {
+            var size = sizeRange.m_size;
+            if (size <= m_sizeThreshold)
+            {
+                other.gameObject.layer = m_holeLayer;
+                
+            }
+
+            return;
+        }
+        other.gameObject.layer = m_holeLayer;
     }
 
     private void OnTriggerExit(Collider other)
     {
-        // TODO (workshop) : remettre l'objet dans m_defaultLayer.
+        other.gameObject.layer = m_defaultLayer;
     }
 }
