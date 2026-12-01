@@ -21,7 +21,7 @@ public class DoorSystem : MonoBehaviour
     {
         var sequence = Sequence.Create();
 
-        sequence.Chain(Tween.LocalPositionX(door_01.transform, endValue:-1.3f, duration:1.5f, startDelay:.2f, ease: Ease.Linear));
-        sequence.Chain(Tween.LocalPositionX(door_02.transform, endValue:1.3f, duration:1.8f));
+        sequence.Chain(Tween.LocalPositionX(door_01.transform, endValue:-1f, duration:1.5f, startDelay:.2f, ease: Ease.InBounce));
+        sequence.Chain(Tween.LocalPositionX(door_02.transform, endValue:1f, duration:1.8f));
     }
 }

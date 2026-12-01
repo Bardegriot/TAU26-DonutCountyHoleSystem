@@ -8,9 +8,9 @@ Shader "Custom/Mask"
 			"RenderType" = "Opaque"
 		}
 
-		Pass {
+		Pass { ZWrite Off }
 			// TODO (workshop) : ce disque ne doit pas cacher l'intérieur du trou.
 			// Quel état de rendu faut-il changer ?
-		}
+		
 	}
 }
