@@ -32,7 +32,7 @@ public class PhysicLayerSwitch : MonoBehaviour
         _targetScale = _initialScale * m_sizeThreshold / 2;
         _parentTransform.localScale = Vector3.MoveTowards(_parentTransform.localScale, _targetScale, _sizeChangeSpeed * Time.deltaTime);
 
-        while (_itemsToProcess.Count >= 0)
+        while (_itemsToProcess.Count > 0)
         {
             var item =  _itemsToProcess.Dequeue();
             var sizeRangeDequeued = item.gameObject.GetComponent<SizeRange>();
@@ -45,9 +45,6 @@ public class PhysicLayerSwitch : MonoBehaviour
                 m_sizeThreshold += Mathf.RoundToInt(width);
             }
         }
-        
-            
-        
     }
 
     private void OnTriggerEnter(Collider other)
@@ -64,19 +61,11 @@ public class PhysicLayerSwitch : MonoBehaviour
         }
     }
 
-    /*private void OnTriggerStay(Collider other)
-    {
-        if (other.transform.position.y <= -_fallDistancethreshold / 2 && _hasToCheckHoleSize)
-        {
-            _itemsToProcess.Enqueue(other);
-        }
-    }*/
-
     private void OnTriggerExit(Collider other)
     {
         other.gameObject.layer = m_defaultLayer;
         var sizeRangeExit = other.GetComponent<SizeRange>();
-        if (sizeRangeExit != null && transform.position.y <= -_fallDistancethreshold)
+        if (sizeRangeExit != null && other.transform.position.y <= -_fallDistancethreshold / 2)
         {
             if (sizeRangeExit.m_hasToPingHoleSize)
             {
