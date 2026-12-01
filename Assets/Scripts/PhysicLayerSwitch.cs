@@ -12,10 +12,16 @@ public class PhysicLayerSwitch : MonoBehaviour
     {
         // TODO (workshop) : passer l'objet dans m_holeLayer pour qu'il traverse le sol.
         // Si l'objet possède un SizeRange, ne le faire que si sa taille <= m_sizeThreshold.
+        Debug.Log(other.gameObject.layer);
+        var sizeRange = other.GetComponent<SizeRange>();
+        if (sizeRange != null && sizeRange.m_size <= m_sizeThreshold)
+        {
+            other.gameObject.layer = m_holeLayer;
+        }
     }
 
     private void OnTriggerExit(Collider other)
     {
-        // TODO (workshop) : remettre l'objet dans m_defaultLayer.
+        other.gameObject.layer = m_defaultLayer;
     }
 }

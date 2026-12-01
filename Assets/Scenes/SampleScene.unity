@@ -258,7 +258,8 @@ GameObject:
   - component: {fileID: 29412087}
   - component: {fileID: 29412086}
   - component: {fileID: 29412085}
-  m_Layer: 9
+  - component: {fileID: 29412089}
+  m_Layer: 0
   m_Name: Sphere (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -385,6 +386,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 29412083}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &29412089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29412083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 1
 --- !u!1 &43040063
 GameObject:
   m_ObjectHideFlags: 0
@@ -395,7 +409,8 @@ GameObject:
   m_Component:
   - component: {fileID: 43040064}
   - component: {fileID: 43040065}
-  m_Layer: 9
+  - component: {fileID: 43040066}
+  m_Layer: 0
   m_Name: GameObject (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -438,6 +453,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.28, y: 0.73, z: 0.37}
   m_Center: {x: 0.88, y: -0.51, z: -1.91}
+--- !u!114 &43040066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 43040063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &121261147
 GameObject:
   m_ObjectHideFlags: 0
@@ -451,7 +479,8 @@ GameObject:
   - component: {fileID: 121261150}
   - component: {fileID: 121261149}
   - component: {fileID: 121261148}
-  m_Layer: 9
+  - component: {fileID: 121261153}
+  m_Layer: 0
   m_Name: Cube (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -578,6 +607,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726877840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &121261153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 121261147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!43 &153826992
 Mesh:
   m_ObjectHideFlags: 0
@@ -770,7 +812,8 @@ GameObject:
   - component: {fileID: 230006212}
   - component: {fileID: 230006211}
   - component: {fileID: 230006210}
-  m_Layer: 9
+  - component: {fileID: 230006215}
+  m_Layer: 0
   m_Name: Cube (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -897,6 +940,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726877840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &230006215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230006209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &243385337
 GameObject:
   m_ObjectHideFlags: 0
@@ -910,7 +966,8 @@ GameObject:
   - component: {fileID: 243385339}
   - component: {fileID: 243385338}
   - component: {fileID: 243385342}
-  m_Layer: 9
+  - component: {fileID: 243385343}
+  m_Layer: 0
   m_Name: Cube (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1037,6 +1094,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &243385343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 243385337}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &258782789
 GameObject:
   m_ObjectHideFlags: 0
@@ -1050,7 +1120,8 @@ GameObject:
   - component: {fileID: 258782792}
   - component: {fileID: 258782791}
   - component: {fileID: 258782790}
-  m_Layer: 9
+  - component: {fileID: 258782795}
+  m_Layer: 0
   m_Name: Cube (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1177,6 +1248,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726877840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &258782795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 258782789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &261759170
 GameObject:
   m_ObjectHideFlags: 0
@@ -1240,7 +1324,8 @@ GameObject:
   - component: {fileID: 573569384}
   - component: {fileID: 573569383}
   - component: {fileID: 573569382}
-  m_Layer: 9
+  - component: {fileID: 573569387}
+  m_Layer: 0
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1367,6 +1452,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726877840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &573569387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 573569381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 1
 --- !u!43 &646413002
 Mesh:
   m_ObjectHideFlags: 0
@@ -2792,7 +2890,8 @@ GameObject:
   m_Component:
   - component: {fileID: 765383530}
   - component: {fileID: 765383531}
-  m_Layer: 9
+  - component: {fileID: 765383532}
+  m_Layer: 0
   m_Name: GameObject (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2835,6 +2934,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.28, y: 0.73, z: 0.37}
   m_Center: {x: 0.88, y: -0.51, z: 1.79}
+--- !u!114 &765383532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 765383529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &791650968
 GameObject:
   m_ObjectHideFlags: 0
@@ -2848,7 +2960,8 @@ GameObject:
   - component: {fileID: 791650972}
   - component: {fileID: 791650971}
   - component: {fileID: 791650970}
-  m_Layer: 9
+  - component: {fileID: 791650974}
+  m_Layer: 0
   m_Name: Sphere (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2975,6 +3088,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 791650968}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &791650974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 791650968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 1
 --- !u!1 &867987056
 GameObject:
   m_ObjectHideFlags: 0
@@ -2988,7 +3114,8 @@ GameObject:
   - component: {fileID: 867987061}
   - component: {fileID: 867987060}
   - component: {fileID: 867987059}
-  m_Layer: 9
+  - component: {fileID: 867987063}
+  m_Layer: 0
   m_Name: Cube (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3115,6 +3242,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 867987056}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &867987063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 867987056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &963194225
 GameObject:
   m_ObjectHideFlags: 0
@@ -3317,7 +3457,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_defaultLayer: 9
   m_holeLayer: 8
-  m_sizeThreshold: 0
+  m_sizeThreshold: 2
 --- !u!135 &1310816426
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -5988,7 +6128,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1419697156}
   - component: {fileID: 1419697157}
-  m_Layer: 9
+  - component: {fileID: 1419697158}
+  m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6031,6 +6172,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.92, y: 0.14, z: 4.02}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1419697158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1419697155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &1424481699
 GameObject:
   m_ObjectHideFlags: 0
@@ -8981,7 +9135,8 @@ GameObject:
   - component: {fileID: 1465731022}
   - component: {fileID: 1465731021}
   - component: {fileID: 1465731020}
-  m_Layer: 9
+  - component: {fileID: 1465731025}
+  m_Layer: 0
   m_Name: Cube (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9108,6 +9263,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726877840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1465731025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1465731019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &1475482889
 GameObject:
   m_ObjectHideFlags: 0
@@ -9118,7 +9286,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1475482890}
   - component: {fileID: 1475482891}
-  m_Layer: 9
+  - component: {fileID: 1475482892}
+  m_Layer: 0
   m_Name: GameObject (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9161,6 +9330,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.28, y: 0.73, z: 0.37}
   m_Center: {x: -0.91, y: -0.51, z: 1.79}
+--- !u!114 &1475482892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475482889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &1536672220
 GameObject:
   m_ObjectHideFlags: 0
@@ -9174,7 +9356,8 @@ GameObject:
   - component: {fileID: 1536672225}
   - component: {fileID: 1536672224}
   - component: {fileID: 1536672223}
-  m_Layer: 9
+  - component: {fileID: 1536672227}
+  m_Layer: 0
   m_Name: Cube (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9301,6 +9484,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1536672220}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1536672227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536672220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!1 &1603756040
 GameObject:
   m_ObjectHideFlags: 0
@@ -9311,7 +9507,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1603756041}
   - component: {fileID: 1603756042}
-  m_Layer: 9
+  - component: {fileID: 1603756043}
+  m_Layer: 0
   m_Name: GameObject (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9354,6 +9551,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.28, y: 0.73, z: 0.37}
   m_Center: {x: -0.91, y: -0.51, z: -1.91}
+--- !u!114 &1603756043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1603756040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 2
 --- !u!850595691 &1668449404
 LightingSettings:
   m_ObjectHideFlags: 0
@@ -9443,7 +9653,8 @@ GameObject:
   - component: {fileID: 1680457233}
   - component: {fileID: 1680457232}
   - component: {fileID: 1680457237}
-  m_Layer: 9
+  - component: {fileID: 1680457238}
+  m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9582,7 +9793,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_size: 5
+  m_size: 2
+--- !u!114 &1680457238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1680457231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 0
 --- !u!1 &1726774838
 GameObject:
   m_ObjectHideFlags: 0
@@ -9803,7 +10027,8 @@ GameObject:
   - component: {fileID: 1933671868}
   - component: {fileID: 1933671867}
   - component: {fileID: 1933671866}
-  m_Layer: 9
+  - component: {fileID: 1933671871}
+  m_Layer: 0
   m_Name: Sphere (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9930,6 +10155,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726877840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1933671871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1933671865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 1
 --- !u!43 &1994148480
 Mesh:
   m_ObjectHideFlags: 0
@@ -10121,7 +10359,8 @@ GameObject:
   - component: {fileID: 2046265707}
   - component: {fileID: 2046265706}
   - component: {fileID: 2046265708}
-  m_Layer: 9
+  - component: {fileID: 2046265709}
+  m_Layer: 0
   m_Name: Table
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10232,6 +10471,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &2046265709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2046265704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c6e48de25732064fab62e4e4967a1a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SizeRange
+  m_size: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
