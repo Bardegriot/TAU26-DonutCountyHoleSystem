@@ -37,7 +37,7 @@ public class PhysicLayerSwitch : MonoBehaviour
             var item =  _itemsToProcess.Dequeue();
             var sizeRangeDequeued = item.gameObject.GetComponent<SizeRange>();
 
-            if (sizeRangeDequeued.m_hasToPingHoleSize = true)
+            if (sizeRangeDequeued.m_hasToPingHoleSize)
             {
                 float width = item.bounds.extents.x * 2;
                 sizeRangeDequeued.m_hasToPingHoleSize = false;
@@ -49,21 +49,30 @@ public class PhysicLayerSwitch : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // TODO (workshop) : passer l'objet dans m_holeLayer pour qu'il traverse le sol.
-        // Si l'objet possède un SizeRange, ne le faire que si sa taille <= m_sizeThreshold.
-        
         Debug.Log(other.gameObject.layer);
         var sizeRangeEnter = other.GetComponent<SizeRange>();
         if (sizeRangeEnter != null && sizeRangeEnter.m_size <= m_sizeThreshold)
         {
             sizeRangeEnter.m_hasToPingHoleSize  = true;
             other.gameObject.layer = m_holeLayer;
+            Collider[] childrenGO = other.GetComponentsInChildren<Collider>();
+            if(childrenGO.Length < 1) Debug.Log($"{other.gameObject.name} has {childrenGO.Length} children colliders");
+            foreach (Collider go in childrenGO)
+            {
+                go.gameObject.layer = m_holeLayer;
+            }
         }
     }
 
     private void OnTriggerExit(Collider other)
     {
         other.gameObject.layer = m_defaultLayer;
+        Collider[] chidrenGO = other.GetComponentsInChildren<Collider>();
+        foreach (Collider go in chidrenGO)
+        {
+            go.gameObject.layer = m_defaultLayer;
+        }
+    
         var sizeRangeExit = other.GetComponent<SizeRange>();
         if (sizeRangeExit != null && other.transform.position.y <= -_fallDistancethreshold / 2)
         {
