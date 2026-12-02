@@ -10305,6 +10305,7 @@ GameObject:
   - component: {fileID: 2046265706}
   - component: {fileID: 2046265708}
   - component: {fileID: 2046265709}
+  - component: {fileID: 2046265710}
   m_Layer: 9
   m_Name: Table
   m_TagString: Untagged
@@ -10430,6 +10431,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SizeRange
   m_size: 6
   m_hasToPingHoleSize: 0
+--- !u!65 &2046265710
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2046265704}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.0000002, y: 0.9152114, z: 4}
+  m_Center: {x: 0.00000011920929, y: -0.40760568, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
